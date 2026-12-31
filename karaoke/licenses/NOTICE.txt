@@ -1,0 +1,20 @@
+Third-party software and data used by this page
+
+1. Voice separation model: lib/vocal-model.json
+   KUIELab-MDX-Net vocals model (leaderboard B) by Minseok Kim, Woosung Choi, Jaehwa Chung, Daewon Lee and Soonyoung Jung.
+   Source: https://github.com/kuielab/mdx-net-submission (branch leaderboard_B, onnx/vocals.onnx), MIT License: MIT-mdx-net-submission.txt
+   Architecture and training code: https://github.com/kuielab/mdx-net, MIT License: MIT-mdx-net.txt
+   Changes: weights converted to 8-bit integers and stored as JSON.
+
+2. Mediabunny and @mediabunny/aac-encoder, (c) Vanilagy and contributors, unmodified.
+   Source: https://github.com/Vanilagy/mediabunny, MPL-2.0: MPL-2.0.txt
+
+3. FFmpeg AAC encoder, compiled to WebAssembly inside lib/mediabunny-aac-encoder.min.mjs, unmodified.
+   Source: https://github.com/FFmpeg/FFmpeg/tree/60a2818f76dcd1fee3155b1791304af104a0fc1b
+   Build steps: https://github.com/Vanilagy/mediabunny/tree/main/packages/aac-encoder
+   LGPL-2.1 or later: LGPL-2.1.txt, FFmpeg-LICENSE.md
+
+4. TensorFlow.js, (c) Google LLC, unmodified.
+   Source: https://github.com/tensorflow/tfjs, Apache-2.0: Apache-2.0.txt
+
+Fonts are loaded from Google Fonts and are not stored here.
