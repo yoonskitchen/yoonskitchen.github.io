@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="vi">
 <head>
 <meta charset="utf-8">
 <link rel="icon" href="icon.png">
-<title>노래방 스튜디오</title>
+<title>Karaoke Studio</title>
 <meta name="robots" content="noindex">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icon.png">
@@ -97,7 +97,7 @@
         <div class="chips" id="tstyle"></div>
         <label class="check"><input type="checkbox" id="titleAll"><span>영상 내내 보이기 (끄면 처음 6초만)</span></label>
         <details id="own"><summary>노래 제목과 가사도 직접 넣기</summary>
-        <p class="note">한글로 적어도 돼요. 저장한 영상에는 고른 언어로 들어가요.</p>
+        <p class="note">베트남어로 바로 적어 주세요. 적은 그대로 영상에 나와요.</p>
         <h2>노래 제목</h2>
         <label class="field"><span>제목</span><input id="title" maxlength="40" placeholder="노래 제목"></label>
         <label class="field"><span>아래 글</span><input id="artist" maxlength="40" placeholder="예: 퇴근하고 한 곡"></label>
@@ -108,7 +108,7 @@
         <button class="go" id="tap" hidden></button>
         <ol id="lines"></ol>
         </details>
-        <div id="vibox" hidden><h2>영상에 나올 글</h2><button class="go" id="vigo"></button><p class="alert" id="trmsg" role="alert" hidden></p><p class="note">어색한 말은 칸을 눌러 고칠 수 있어요. 바꾸지 않고 저장해도 자동으로 번역돼요.</p><div id="virows"></div></div>
+        <div id="vibox" hidden><h2>영상에 나올 글</h2><button class="go" id="vigo" hidden></button><p class="alert" id="trmsg" role="alert" hidden></p><p class="note">한글은 영상에 안 나와요. 아래 칸에 베트남어로 적어 주세요.</p><div id="virows"></div></div>
         <h2>마지막 점수판</h2>
         <label class="check"><input type="checkbox" id="score"><span>끝날 때 노래방 점수 보여 주기</span></label>
         <label class="field"><span>점수</span><input id="scoreVal" type="number" min="0" max="100" inputmode="numeric"></label>
@@ -125,7 +125,7 @@
         <h2>올릴 때 쓸 글</h2>
         <textarea id="caption" rows="3" aria-label="올릴 때 쓸 글"></textarea>
         <p class="note" id="capko"></p>
-        <div class="two"><button id="copy">글 복사</button><button id="capvi">번역하기</button></div>
+        <div class="two" style="grid-template-columns:1fr"><button id="copy">글 복사</button><button id="capvi" hidden>번역하기</button></div>
         <p class="note">저장한 영상은 틱톡 앱의 + 버튼, 업로드에서 고르면 돼요. 유명한 노래의 반주가 들어 있으면 틱톡이 소리를 끄거나 공개를 막을 수 있어요.</p>
         <details><summary>쓰인 도구</summary><p class="note" id="perf" hidden></p><p class="note">목소리 분리: KUIELab-MDX-Net, Kim, Choi, Chung, Lee, Jung(MIT), 크기를 줄여 씀. 영상 저장: Mediabunny(MPL-2.0), FFmpeg AAC(LGPL-2.1). 계산: TensorFlow.js(Apache-2.0).</p><p class="note"><a href="licenses/NOTICE.txt">Licenses</a></p></details>
       </div>

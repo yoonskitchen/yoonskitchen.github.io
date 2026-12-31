@@ -1,1 +1,1 @@
-{"name":"노래방 스튜디오","short_name":"노래방","start_url":"./","scope":"./","display":"standalone","background_color":"#fff5f8","theme_color":"#ffa3bd","icons":[{"src":"icon.png","sizes":"512x512","type":"image/png"}]}
+{"name":"Karaoke Studio","short_name":"Karaoke","lang":"vi","start_url":"./","scope":"./","display":"standalone","background_color":"#fff5f8","theme_color":"#ffa3bd","icons":[{"src":"icon.png","sizes":"512x512","type":"image/png"}]}

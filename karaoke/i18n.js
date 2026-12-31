@@ -135,7 +135,7 @@ AI가 새로 쓰기|Nhờ AI viết mới|Let AI write new ones
 직접 고친 자막|Phụ đề bạn đã sửa|Edited by you
 이 자막은 안 나와요|Phụ đề này sẽ không hiện|This caption won't show
 비우면 안 나와요|Để trống thì không hiện|Leave empty to hide
-저장할 때 번역돼요|Sẽ được dịch khi lưu|Translated when you save
+한글은 안 나와요. 베트남어로 적어 주세요|Chữ Hàn không hiện, hãy nhập tiếng Việt|Korean will not show, please retype it
 맨 위 글자 모양|Kiểu chữ trên cùng|Top text style
 예능 자막|Gameshow|Variety show
 네온사인|Đèn neon|Neon sign
@@ -143,7 +143,7 @@ AI가 새로 쓰기|Nhờ AI viết mới|Let AI write new ones
 음반 카드|Thẻ đĩa nhạc|Record card
 영상 내내 보이기 (끄면 처음 6초만)|Hiện suốt video (tắt thì chỉ 6 giây đầu)|Show the whole time (off: first 6 seconds)
 노래 제목과 가사도 직접 넣기|Tự thêm tên bài và lời|Add the song title and lyrics yourself
-한글로 적어도 돼요. 저장한 영상에는 고른 언어로 들어가요.|Viết tiếng Hàn cũng được. Video lưu ra sẽ dùng ngôn ngữ đã chọn.|You can type in Korean. The saved video uses the language you chose.
+베트남어로 바로 적어 주세요. 적은 그대로 영상에 나와요.|Hãy nhập thẳng bằng tiếng Việt. Video sẽ hiện đúng như bạn nhập.|Type it in the language of your video. It appears exactly as you type it.
 노래 제목|Tên bài hát|Song title
 제목|Tiêu đề|Title
 아래 글|Dòng dưới|Line below
@@ -160,7 +160,7 @@ AI가 새로 쓰기|Nhờ AI viết mới|Let AI write new ones
 영상에 나올 글|Chữ sẽ hiện trong video|Text in the video
 번역하기|Dịch|Translate
 모두 번역됐어요|Đã dịch hết|All translated
-어색한 말은 칸을 눌러 고칠 수 있어요. 바꾸지 않고 저장해도 자동으로 번역돼요.|Câu nào chưa tự nhiên thì bấm vào ô để sửa. Lưu luôn cũng được, app sẽ tự dịch.|Tap a box to fix anything awkward. If you just save, it is translated automatically.
+한글은 영상에 안 나와요. 아래 칸에 베트남어로 적어 주세요.|Chữ Hàn không hiện trong video. Hãy nhập tiếng Việt vào các ô bên dưới.|Korean does not appear in the video. Type the words for your video in the boxes below.
 아직 안 바꿨어요|Chưa dịch|Not translated yet
 마지막 점수판|Bảng điểm cuối|Final score board
 끝날 때 노래방 점수 보여 주기|Hiện điểm karaoke lúc kết thúc|Show a karaoke score at the end
@@ -257,8 +257,8 @@ const FORMS = [ // 숫자나 이름이 끼는 문구: [모양, 베트남어, 영
   [/^걸린 시간: 목소리 나누기 (\d+)초\((.*)\), 영상 만들기 (\d+)초$/, 'Thời gian: tách giọng @1 giây (@2), tạo video @3 giây', 'Time taken: voice separation @1s (@2), video @3s'],
   [/^원문: (.*)$/s, 'Bản gốc: @1', 'Original: @1'],
 ];
-const UIKEY = 'karaoke-studio-ui', HANGUL = /[\u1100-\u11ff\u3130-\u318f\uac00-\ud7a3]/;
-let UI = 'ko'; try { const v = localStorage.getItem(UIKEY); if (v === 'vi' || v === 'en') UI = v; } catch { }
+const UIKEY = 'karaoke-web-ui', HANGUL = /[\u1100-\u11ff\u3130-\u318f\uac00-\ud7a3]/;
+let UI = 'vi'; try { const v = localStorage.getItem(UIKEY); if (v === 'ko' || v === 'en') UI = v; } catch { }
 function T(s) {
   if (UI === 'ko' || !HANGUL.test(s)) return s; const n = UI === 'vi' ? 0 : 1, k = s.trim(); if (Object.hasOwn(DICT, k)) return DICT[k][n];
   for (const [re, ...v] of FORMS) { const m = re.exec(k); if (m) return v[n].replace(/([$@])(\d)/g, (_, c, i) => c === '$' ? T(m[i]) : m[i]); }
